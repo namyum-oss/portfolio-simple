@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Namya Sahu — Still becoming. Always building.</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Manrope:wght@400;600&family=Kalam&display=swap">
+<style>
+/* ===== BASIC LOOK: colours, fonts, background ===== */
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body { margin: 0; background: #401824; color: #e6c8ca; font: 16px/1.65 Manrope, sans-serif; }
+/* ===== MOVING BACKGROUND ===== */
+body::before { content: ""; position: fixed; inset: -25%; z-index: -1; background: url(silk.svg) center/cover; animation: drift 5s ease-in-out infinite alternate; }
+@keyframes drift { from { transform: translate(-10%, -6%); } to { transform: translate(10%, 6%) scale(1.2); } }
+
+h1, h2 { font-family: Italiana, serif; font-weight: 400; color: #fff1ee; line-height: 1.1; }
+h1 { font-size: clamp(4rem, 9vw, 8rem); margin: 0; }
+h2 { font-size: clamp(2.2rem, 5vw, 3.5rem); }
+h3 { color: #fff1ee; margin: 8px 0; }
+a { color: #edb8c3; }
+section { max-width: 1100px; margin: auto; padding: 90px 24px; }
+.label { color: #ed98a6; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; }
+.note { font-family: Kalam, cursive; font-size: 1.3rem; color: #edb8c3; }
+
+/* ===== OPENING SCREEN ===== */
+#gate { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; }
+#gate p { max-width: 420px; }
+#gate button { width: 128px; height: 128px; border-radius: 50%; }
+body:has(#gate) { overflow: hidden; }
+body:has(#gate) > nav, body:has(#gate) > section { visibility: hidden; }
+button { background: none; border: 1px solid #a16b75; border-radius: 99px; color: #f0dfe0; padding: 8px 18px; cursor: pointer; }
+button:hover { border-color: #ed98a6; }
+
+/* ===== NAVIGATION BAR ===== */
+nav { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 14px; background: #401824dd; font-size: 14px; }
+nav a { text-decoration: none; }
+
+/* ===== LAYOUT: cards, grid, project row ===== */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.card { border: 1px solid #ffd2da4d; border-radius: 28px; padding: 28px; background: linear-gradient(155deg, #7735467a, #390f1fa6); transition: .4s; }
+.card:hover { transform: translateY(-4px); border-color: #ed98a6; }
+.tag { display: inline-block; border: 1px solid #d48b9e55; border-radius: 99px; padding: 2px 12px; margin: 3px; font-size: 13px; }
+.row { display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 16px; }
+.row > .card { flex: 0 0 min(80%, 460px); scroll-snap-align: start; }
+.row > .card:hover { transform: none; }
+summary { cursor: pointer; color: #ed98a6; margin-top: 16px; }
+img { max-width: 100%; }
+
+/* ===== CURSOR GLOW ===== */
+#glow { position: fixed; width: 300px; height: 300px; margin: -150px; border-radius: 50%; pointer-events: none; background: radial-gradient(#b04c6740, transparent 70%); left: -999px; }
+
+/* ===== MOBILE ===== */
+@media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div id="glow"></div>
+
+<!-- OPENING SCREEN -->
+<div id="gate">
+  <span class="label">Portfolio · 2026</span>
+  <h1>Namya Sahu</h1>
+  <p>A first-year computer science student documenting the process of learning how things work — and building the things that could work better.</p>
+  <button onclick="document.getElementById('gate').remove()">ENTER</button>
+</div>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="#intro">Intro</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
+  <a href="#education">Education</a><a href="#achievements">Recognition</a><a href="#exploring">Exploring</a><a href="#contact">Contact</a>
+</nav>
+
+<!-- INTRO -->
+<section id="intro">
+  <span class="label">Portfolio / 2026</span>
+  <h1>Namya Sahu</h1>
+  <p>B.Tech CSE (AI &amp; ML), First Year</p>
+  <p style="max-width:600px">A first-year computer science student documenting the process of learning how things work — and building the things that could work better.</p>
+  <span class="tag">Computer science</span><span class="tag">AI &amp; ML</span><span class="tag">Product thinking</span>
+  <div class="card" style="max-width:600px;margin:28px 0">
+    <span class="note">A personal note</span>
+    <p>Creative writing and fictional worldbuilding shape how I think. I bring that same curiosity and attention to detail to the systems and products I build.</p>
+  </div>
+  <a href="#about">↓ Explore portfolio</a>
+</section>
+
+<!-- ABOUT (with photo) -->
+<section id="about">
+  <h2>Who is behind this?</h2>
+  <div class="two">
+    <div>
+      <p>I'm a Computer Science student at Newton School of Technology, exploring the intersection of technology, problem-solving and creative thinking.</p>
+      <p>I'm interested in understanding how things work, identifying what could work better, and turning seemingly abstract ideas into tangible products and experiences.</p>
+      <p>I'm early in my journey, and I intend to make the most of it.</p>
+      <p><em>This is a record of that process.</em></p>
+      <p>Newton School of Technology, Bengaluru · Expected graduation 2030</p>
+      <span class="tag">Study: B.Tech CSE</span><span class="tag">Focus: AI &amp; ML</span><span class="tag">Based at: Bengaluru</span>
+    </div>
+    <img src="namya-portrait-cutout.png" alt="Namya Sahu in a maroon blazer">
+  </div>
+  <div class="card">
+    <span class="note">Beyond the terminal</span>
+    <p>Creative writing and fictional worldbuilding — building places that do not exist yet, carefully enough that they almost could.</p>
+  </div>
+</section>
+
+<!-- PROJECTS (sideways scrolling cards) -->
+<section id="projects">
+  <h2>Project timeline</h2>
+  <p>9 Nov 2026: Expense Tracker · 21 Nov 2026: AROVA · 25 Nov 2026: Digital Detective</p>
+  <p><button onclick="track.scrollBy(-480,0)">← Previous</button> <button onclick="track.scrollBy(480,0)">Next →</button></p>
+  <div class="row" id="track">
+
+    <!-- Project 1: AROVA -->
+    <div class="card">
+      <span class="label">Featured · Built at a competition · login issue since fixed</span>
+      <h3>AROVA</h3>
+      <p>Local-first community health documentation for ASHA workers</p>
+      <p>A local-first application designed for ASHA workers to keep patient and household records, document visits, capture voice notes, generate structured reports and manage follow-ups — all without depending on a reliable internet connection.</p>
+      <a href="https://github.com/namyum-oss/AROVA" target="_blank">GitHub</a> ·
+      <a href="https://arova-sooty.vercel.app/" target="_blank">Live app</a>
+      <details>
+        <summary>Full story</summary>
+        <h3>The problem</h3><p>ASHA workers do frontline community health work in conditions where internet connectivity is unreliable and workflows are regularly interrupted. Documentation depends on repetitive manual effort, information gets lost between visits, and retrieving previously entered records is difficult.</p>
+        <h3>The original idea</h3><p>The idea for AROVA originated with Namya. The objective: a practical documentation solution designed around the actual working conditions of ASHA workers — one that keeps working when the network does not.</p>
+        <h3>Research &amp; competitive analysis</h3><p>Namya researched existing solutions in the space, identified their practical limitations, and proposed improvements to address them.</p>
+        <h3>Product decisions</h3><p>Key design questions shaped the build: How does the app behave when connectivity drops mid-entry? How is a worker’s interrupted workflow recovered? How is previously entered information made accessible again? The answers became the local-first architecture.</p>
+        <h3>Implementation</h3>
+        <ul><li>Implemented: offline recording, voice transcription, structured report generation, workflow recovery, local data persistence</li><li>Partially implemented: background processing after reconnect</li><li>Worker accounts and login: built; login interface was missing at the demo, since fixed</li></ul>
+        <h3>My contribution</h3>
+        <ul><li>Originated the application idea</li><li>Led initial product conceptualisation</li><li>Planned important features</li><li>Researched existing solutions</li><li>Identified practical limitations and potential improvements</li><li>Contributed to initial backend development</li><li>Collaborated with teammates who continued and completed backend development</li></ul>
+        <p>AROVA was a team effort. Namya originated the idea and led the initial product thinking; teammates carried substantial parts of the build, including the remainder of the backend.</p>
+        <p>During the competition demonstration, the judges could not access the application because the login interface was missing at that time. This has since been fixed. The Gnani speech-to-text integration is currently having issues, so live voice transcription may not work.</p>
+      </details>
+    </div>
+
+    <!-- Project 2: Expense Tracker -->
+    <div class="card">
+      <span class="label">Python utility application</span>
+      <h3>Expense Tracker</h3>
+      <p>A Python command-line utility for recording personal expenses, reviewing saved entries and calculating the total spent. It brings together lists, dictionaries, loops and conditions in a practical program.</p>
+      <span class="tag">Python</span><br>
+      <a href="https://github.com/namyum-oss/Expense-Tracker" target="_blank">GitHub</a>
+      <details>
+        <summary>Full story</summary>
+        <ul><li>Record individual expenses</li><li>Store expense information using Python data structures</li><li>Display previously recorded expenses</li><li>Calculate total expenditure</li></ul>
+        <p>Learned: lists and dictionaries, loops and conditional statements, basic data handling, programming logic and problem-solving, and how programming fundamentals combine into a practical utility.</p>
+      </details>
+    </div>
+
+    <!-- Project 3: Digital Detective -->
+    <div class="card">
+      <span class="label">Foundational computer science project</span>
+      <h3>Digital Detective</h3>
+      <p>A practical computer science learning project covering how computers run programs, how operating systems manage processes and how number systems work. A number converter puts the number-system concepts into practice using Python.</p>
+      <span class="tag">Python</span><span class="tag">Terminal</span><span class="tag">Git and GitHub</span><br>
+      <a href="https://github.com/namyum-oss/digital-detective-8464" target="_blank">GitHub</a>
+      <details>
+        <summary>Full story</summary>
+        <ul><li>Computer fundamentals</li><li>Terminal commands</li><li>Operating systems and their functions</li><li>Programs and processes</li><li>Number systems</li><li>Python programming</li><li>Git and GitHub</li><li>Computer networks</li><li>Number converter</li></ul>
+        <p>Developed foundational knowledge of how computers operate, how software executes and how different areas of computer science connect.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>What she works with, honestly</h2>
+  <div class="grid">
+    <div class="card"><h3>Programming</h3><span class="tag">Python</span><p>Programming fundamentals, lists and dictionaries, functions and recursion, basic algorithmic problem-solving. Applied in the Expense Tracker and number conversion exercises.</p></div>
+    <div class="card"><h3>Web technologies</h3><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><p>Basic previous exposure, currently needs refreshing.</p></div>
+    <div class="card"><h3>Development tools</h3><span class="tag">Git &amp; GitHub</span><span class="tag">VS Code</span><p>Branches, commits, pull requests, collaboration workflows, running programs, terminals and debugging basics.</p></div>
+    <div class="card"><h3>Artificial intelligence</h3><span class="tag">AI / ML</span><p>Foundational understanding, currently learning.</p></div>
+  </div>
+  <p><em>No proficiency percentages. This is an honest snapshot of a first-year student’s working toolkit — it changes as she learns.</em></p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2>Where the journey is anchored</h2>
+  <div class="card">
+    <span class="label">2026 — 2030 (expected) · In progress</span>
+    <h3>B.Tech Computer Science and Engineering (AI &amp; ML)</h3>
+    <p>Newton School of Technology, Bengaluru</p>
+    <details><summary>View details</summary><p>First year. Currently building fundamentals across programming, web technologies and AI/ML.</p></details>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <h2>A moment worth marking</h2>
+  <div class="card">
+    <span class="label">2026</span>
+    <h3>InnovateX 2026 — Third Place</h3>
+    <p>Engineers' Day celebrations, S-VYASA University</p>
+    <details><summary>View achievement</summary><p>Team Danava secured third place for “Wait a Second”, an education application. This was a team achievement — the application was developed collaboratively.</p></details>
+  </div>
+</section>
+
+<!-- EXPLORING -->
+<section id="exploring">
+  <h2>Currently exploring</h2>
+  <p><em>An evolving record, not a finished list — updated as new things are tried, broken and understood.</em></p>
+  <div class="grid">
+    <div class="card"><h3>Current experiments</h3><p>Building small Python utilities, including a personal expense tracker.</p></div>
+    <div class="card"><h3>Skills being developed</h3><p>Refreshing HTML, CSS and JavaScript fundamentals while building web experiences.</p></div>
+    <div class="card"><h3>Projects in progress</h3><p>Developing the portfolio and documenting lessons from AROVA.</p></div>
+    <div class="card"><h3>Computer science foundations</h3><p>Working through number systems, operating systems and processes in Digital Detective.</p></div>
+    <div class="card"><h3>Recently learned</h3><p>Python lists, dictionaries and loops through the Expense Tracker. GitHub workflows and using the command line.</p></div>
+  </div>
+</section>
+
+<!-- CONTACT + FOOTER -->
+<section id="contact" style="text-align:center">
+  <h2>The record is ongoing.</h2>
+  <p>If you are building something interesting, or curious about what comes next on this page — the door is open.</p>
+  <div class="grid">
+    <a class="card" href="mailto:rhnamyaau.97@gmail.com">Email<br>rhnamyaau.97@gmail.com</a>
+    <a class="card" href="https://github.com/namyum-oss" target="_blank">GitHub<br>namyum-oss</a>
+    <a class="card" href="https://www.linkedin.com/in/namya-sahu-509873419/" target="_blank">LinkedIn<br>namya-sahu</a>
+  </div>
+  <p><a href="Namya-Sahu-Resume.pdf" download>Download résumé</a></p>
+  <p class="note">Still becoming. Always building.</p>
+  <small>© 2026 Namya Sahu · Built with intention</small>
+</section>
+
+<!-- JAVASCRIPT: glow follows the mouse -->
+<script>
+const glow = document.getElementById('glow');
+document.addEventListener('mousemove', function (e) {
+  glow.style.left = e.clientX + 'px';
+  glow.style.top = e.clientY + 'px';
+});
+</script>
+</body>
+</html>

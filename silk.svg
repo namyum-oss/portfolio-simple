@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#49212e"/>
+      <stop offset=".48" stop-color="#743343"/>
+      <stop offset="1" stop-color="#512634"/>
+    </linearGradient>
+    <linearGradient id="fold" x1=".15" y1="0" x2=".8" y2="1">
+      <stop stop-color="#642939"/>
+      <stop offset=".18" stop-color="#a54b5d"/>
+      <stop offset=".32" stop-color="#d47c86"/>
+      <stop offset=".39" stop-color="#ae5264"/>
+      <stop offset=".57" stop-color="#662637"/>
+      <stop offset=".76" stop-color="#843647"/>
+      <stop offset=".87" stop-color="#ba6575"/>
+      <stop offset="1" stop-color="#632b3b"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2=".7">
+      <stop stop-color="#ce7680" stop-opacity="0"/>
+      <stop offset=".46" stop-color="#efa4a4" stop-opacity=".48"/>
+      <stop offset=".7" stop-color="#b45a6b" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#4b2030" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#fold)" d="M-200 510C100 600 260 360 510 175S1000-80 1350-160L1780-160C1380 100 1110 150 840 340S310 790-200 760Z"/>
+  <path fill="url(#fold)" opacity=".85" d="M-180 920C120 980 360 650 650 505S1140 470 1420 160C1530 40 1640-70 1780-110L1780 145C1570 290 1430 590 1090 670S440 850 180 1100H-180Z"/>
+  <path fill="url(#fold)" opacity=".74" d="M420 1100C680 920 900 940 1180 760S1510 400 1750 350V760C1540 790 1440 970 1250 1100Z"/>
+  <path fill="url(#light)" d="M-100 290C230 410 420 50 780-80L1100-80C690 100 470 490-100 430Z"/>
+  <path fill="url(#light)" d="M-100 810C250 850 475 490 800 370S1360 120 1530-100L1710-100C1490 240 1250 350 850 490S200 950-100 900Z"/>
+</svg>
